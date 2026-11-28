@@ -1,0 +1,10 @@
+# P2 S5 (30 novembre-4 décembre 2026) : planning
+
+Préparé dans la nuit du samedi 28 au dimanche 29 novembre 2026 (tâche planifiée). Semaine de classe complète : zone A, vacances de Noël du 19 décembre 2026 au 4 janvier 2027 (Onisep) ; aucun jour férié.
+
+- Problème du jour : `npx tsx scripts/cahier.ts 12 CJ-P2S5 cahier-journal/gen/p2s5 liste-courses "Monnaie, liste de courses"` (cadrage : monnaie, liste de courses). Les 15 réponses recalculées (somme des achats, réduction, monnaie rendue ; problèmes à l'envers) : aucune erreur.
+- Calcul mental : `calcmental.py CJ-P2S5-<Jour> 4,8 4,8` (mardi, vendredi ; tables de 4 et 8 = TABLES[S12]) ; `procedures.py CJ-P2S5-<Jour> 2 <CM1|CM2> 12`. 88 calculs revérifiés en fractions exactes : aucune erreur.
+- Contenus : cadrage (maths P2 S5 de la fraction décimale à l'écriture à virgule, CM2 jusqu'aux millièmes ; géométrie P2 S5 carré et rectangle sur papier uni), plan_P2.md (pivot ch. 15, débat, vigilance, corpus de GN ch. 10 à 14), annee/gen_annee.py S12 (verbes et phrases, phrases inductrices, corpus et mots du son [ɑ̃] fiche 9, grammaire 1/3, conjugaison colonne ⚠), data3.py (révision du 18 novembre : géographie « Se déplacer » 1).
+- Décisions : sciences, étape « conducteurs et isolants » (S13 de data3) puisque les circuits en panne ont été faits en S4 ; ch. 15 lu en entier lundi (garde-fou), ch. 16 en lecture offerte jeudi (fin angoissante du ch. 15), ch. 17 à 19 en autonomie avec textes adaptés et audio N1 ; support du mardi : documentaire conducteurs et isolants, stratégie « idée principale d'un paragraphe » ; dix mots : 6 du son, autant et peu (invariables de quantité), centième et transport (disciplines), CM2 + longtemps, ensemble ; 3 intrus ajoutés au corpus (chien, femme, ils parlent).
+- Temps forts vérifiés : Téléthon 4-5 décembre 2026 (handicap.fr) ; 3 décembre, journée internationale des personnes handicapées. Lien Éduscol « Se déplacer » (document 16768) ouvert et vérifié.
+- PDF : 4 pages paysage, pas de page blanche, pas de « undefined ».

@@ -1,0 +1,331 @@
+{
+ "numero": 12,
+ "titre": "Monnaie, liste de courses",
+ "graine": "CJ-P2S5",
+ "Lundi": {
+  "1": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, Léa achète un sac de carottes à 4 € et une brosse à 3 €. Elle paie avec un billet de 10 €.",
+    "question": "Combien d'argent doit-on rendre à Léa ?",
+    "guidees": [
+     "Combien coûtent les deux articles ensemble ?",
+     "Combien d'argent doit-on rendre à Léa ?"
+    ],
+    "situations": [
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Union : 4 + 3 = 7 € (prix à payer)",
+     "Retrait : 10 − 7 = 3 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 3 € à Léa.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, Léa achète 4 sacs de carottes à 2,10 € pièce et une brosse à 10,50 €. Elle paie avec un billet de 20 €.",
+    "question": "Combien d'argent doit-on rendre à Léa ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Réitération : 2,10 × 4 = 8,40 € (prix des 4 sacs de carottes)",
+     "Union : 8,40 + 10,50 = 18,90 € (prix à payer)",
+     "Retrait : 20 − 18,90 = 1,10 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 1,10 € à Léa.",
+    "parasites": []
+   }
+  ],
+  "3": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, Léa achète trois sacs de carottes à 2,30 € pièce et une brosse à 11,45 €. Elle a un bon de réduction de 3,50 € sur le total. Elle paie avec un billet de 20 €. Un cheval adulte pèse environ 480 kg.",
+    "question": "Combien d'argent doit-on rendre à Léa ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Réitération : 2,30 × 3 = 6,90 € (prix des 3 sacs de carottes)",
+     "Union : 6,90 + 11,45 = 18,35 € (prix avant réduction)",
+     "Retrait : 18,35 − 3,50 = 14,85 € (prix à payer)",
+     "Retrait : 20 − 14,85 = 5,15 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 5,15 € à Léa.",
+    "parasites": [
+     "Un cheval adulte pèse environ 480 kg."
+    ]
+   }
+  ]
+ },
+ "Mardi": {
+  "1": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "Au stand de la kermesse, Zoé achète une gaufre à 1 € et un gâteau entier à 6,50 €. Elle paie avec un billet de 10 €.",
+    "question": "Combien d'argent doit-on rendre à Zoé ?",
+    "guidees": [
+     "Combien coûtent les deux articles ensemble ?",
+     "Combien d'argent doit-on rendre à Zoé ?"
+    ],
+    "situations": [
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Union : 1 + 6,50 = 7,50 € (prix à payer)",
+     "Retrait : 10 − 7,50 = 2,50 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 2,50 € à Zoé.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "Au stand de la kermesse, Zoé achète 6 gaufres à 1,70 € pièce et un gâteau entier à 11 €. Elle paie avec un billet de 100 €. La première kermesse de l'école a eu lieu en 1990.",
+    "question": "Combien d'argent doit-on rendre à Zoé ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Réitération : 1,70 × 6 = 10,20 € (prix des 6 gaufres)",
+     "Union : 10,20 + 11 = 21,20 € (prix à payer)",
+     "Retrait : 100 − 21,20 = 78,80 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 78,80 € à Zoé.",
+    "parasites": [
+     "La première kermesse de l'école a eu lieu en 1990."
+    ]
+   }
+  ],
+  "3": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "Au stand de la kermesse, Zoé achète six gaufres à 2,55 € pièce et un gâteau entier à 7,35 €. Elle a un bon de réduction de 3 € sur le total. La première kermesse de l'école a eu lieu en 1985. Elle paie avec un billet de 20 €.",
+    "question": "Combien d'argent doit-on rendre à Zoé ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Réitération : 2,55 × 6 = 15,30 € (prix des 6 gaufres)",
+     "Union : 15,30 + 7,35 = 22,65 € (prix avant réduction)",
+     "Retrait : 22,65 − 3 = 19,65 € (prix à payer)",
+     "Retrait : 20 − 19,65 = 0,35 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 0,35 € à Zoé.",
+    "parasites": [
+     "La première kermesse de l'école a eu lieu en 1985."
+    ]
+   }
+  ]
+ },
+ "Jeudi": {
+  "1": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, Léa achète un sac de carottes à 3 € et une brosse. Elle paie avec un billet de 20 € et on lui rend 9 €.",
+    "question": "Combien coûte la brosse ?",
+    "guidees": [
+     "Combien coûtent les deux articles ensemble ?",
+     "Combien coûte la brosse ?"
+    ],
+    "situations": [
+     "Différence"
+    ],
+    "etapes": [
+     "Différence : 20 − 9 = 11 € (prix à payer)",
+     "Différence : 11 − 3 = 8 € (prix d'une brosse)"
+    ],
+    "reponse": "La brosse coûte 8 €.",
+    "parasites": []
+   },
+   {
+    "contexte": "La kermesse",
+    "enonce": "Au stand de la kermesse, Zoé achète une gaufre à 3 € et un gâteau entier à 10,50 €. Elle paie avec un seul billet et on lui rend 36,50 €.",
+    "question": "Quel billet Zoé a-t-elle donné ?",
+    "guidees": [
+     "Combien coûtent les deux articles ensemble ?",
+     "Quel billet Zoé a-t-elle donné ?"
+    ],
+    "situations": [
+     "Union",
+     "Recherche de l'état initial"
+    ],
+    "etapes": [
+     "Union : 3 + 10,50 = 13,50 € (prix à payer)",
+     "Recherche de l'état initial : 36,50 + 13,50 = 50 € (billet donné)"
+    ],
+    "reponse": "Zoé a donné un billet de 50 €.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, Léa achète 5 sacs de carottes à 3,50 € pièce et une brosse à 8,50 €. Elle paie avec un seul billet et on lui rend 24 €.",
+    "question": "Quel billet Léa a-t-elle donné ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Recherche de l'état initial"
+    ],
+    "etapes": [
+     "Réitération : 3,50 × 5 = 17,50 € (prix des 5 sacs de carottes)",
+     "Union : 17,50 + 8,50 = 26 € (prix à payer)",
+     "Recherche de l'état initial : 24 + 26 = 50 € (billet donné)"
+    ],
+    "reponse": "Léa a donné un billet de 50 €.",
+    "parasites": []
+   },
+   {
+    "contexte": "La kermesse",
+    "enonce": "Au stand de la kermesse, Zoé achète 2 gaufres à 2,80 € pièce et un gâteau entier. Elle paie avec un billet de 20 € et on lui rend 6,40 €. La kermesse commence à 11 h.",
+    "question": "Combien coûte le gâteau entier ?",
+    "guidees": [],
+    "situations": [
+     "Différence",
+     "Réitération"
+    ],
+    "etapes": [
+     "Différence : 20 − 6,40 = 13,60 € (prix à payer)",
+     "Réitération : 2,80 × 2 = 5,60 € (prix des 2 gaufres)",
+     "Différence : 13,60 − 5,60 = 8 € (prix d'un gâteau entier)"
+    ],
+    "reponse": "Le gâteau entier coûte 8 €.",
+    "parasites": [
+     "La kermesse commence à 11 h."
+    ]
+   }
+  ],
+  "3": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, Léa achète deux sacs de carottes à 1,55 € pièce et une brosse. Les prairies du centre couvrent 6 hectares. Elle a un bon de réduction de 3,50 € sur le total. Elle paie avec un billet de 50 € et on lui rend 38,20 €.",
+    "question": "Combien coûte la brosse ?",
+    "guidees": [],
+    "situations": [
+     "Différence",
+     "Réitération",
+     "Recherche de l'état initial"
+    ],
+    "etapes": [
+     "Différence : 50 − 38,20 = 11,80 € (prix à payer)",
+     "Réitération : 1,55 × 2 = 3,10 € (prix des 2 sacs de carottes)",
+     "Recherche de l'état initial : 11,80 + 3,50 = 15,30 € (prix avant réduction)",
+     "Différence : 15,30 − 3,10 = 12,20 € (prix d'une brosse)"
+    ],
+    "reponse": "La brosse coûte 12,20 €.",
+    "parasites": [
+     "Les prairies du centre couvrent 6 hectares."
+    ]
+   },
+   {
+    "contexte": "La kermesse",
+    "enonce": "Au stand de la kermesse, Zoé achète deux gaufres à 1,20 € pièce et un gâteau entier à 7,60 €. Elle a un bon de réduction de 3 € sur le total. La kermesse commence à 10 h. Elle paie avec un seul billet et on lui rend 3 €. La cour de l'école mesure 53 m de long.",
+    "question": "Quel billet Zoé a-t-elle donné ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait",
+     "Recherche de l'état initial"
+    ],
+    "etapes": [
+     "Réitération : 1,20 × 2 = 2,40 € (prix des 2 gaufres)",
+     "Union : 2,40 + 7,60 = 10 € (prix avant réduction)",
+     "Retrait : 10 − 3 = 7 € (prix à payer)",
+     "Recherche de l'état initial : 3 + 7 = 10 € (billet donné)"
+    ],
+    "reponse": "Zoé a donné un billet de 10 €.",
+    "parasites": [
+     "La cour de l'école mesure 53 m de long.",
+     "La kermesse commence à 10 h."
+    ]
+   }
+  ]
+ },
+ "Vendredi": {
+  "1": [
+   {
+    "contexte": "Au zoo",
+    "enonce": "À la boutique du zoo, Léa achète un porte-clés à 3 € et une casquette à 10 €. Elle paie avec un billet de 50 €.",
+    "question": "Combien d'argent doit-on rendre à Léa ?",
+    "guidees": [],
+    "situations": [
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Union : 3 + 10 = 13 € (prix à payer)",
+     "Retrait : 50 − 13 = 37 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 37 € à Léa.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "Au zoo",
+    "enonce": "À la boutique du zoo, Léa achète 2 porte-clés à 2,30 € pièce et une casquette à 12,50 €. Elle paie avec un billet de 20 €. Un lion adulte peut peser jusqu'à 200 kg.",
+    "question": "Combien d'argent doit-on rendre à Léa ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Réitération : 2,30 × 2 = 4,60 € (prix des 2 porte-clés)",
+     "Union : 4,60 + 12,50 = 17,10 € (prix à payer)",
+     "Retrait : 20 − 17,10 = 2,90 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 2,90 € à Léa.",
+    "parasites": [
+     "Un lion adulte peut peser jusqu'à 200 kg."
+    ]
+   }
+  ],
+  "3": [
+   {
+    "contexte": "Au zoo",
+    "enonce": "À la boutique du zoo, Léa achète quatre porte-clés à 1,30 € pièce et une casquette à 7,15 €. Elle a un bon de réduction de 3,50 € sur le total. Elle paie avec un billet de 20 €. Le zoo a ouvert ses portes en 2014. Le zoo ouvre à 10 h.",
+    "question": "Combien d'argent doit-on rendre à Léa ?",
+    "guidees": [],
+    "situations": [
+     "Réitération",
+     "Union",
+     "Retrait"
+    ],
+    "etapes": [
+     "Réitération : 1,30 × 4 = 5,20 € (prix des 4 porte-clés)",
+     "Union : 5,20 + 7,15 = 12,35 € (prix avant réduction)",
+     "Retrait : 12,35 − 3,50 = 8,85 € (prix à payer)",
+     "Retrait : 20 − 8,85 = 11,15 € (monnaie rendue)"
+    ],
+    "reponse": "On doit rendre 11,15 € à Léa.",
+    "parasites": [
+     "Le zoo a ouvert ses portes en 2014.",
+     "Le zoo ouvre à 10 h."
+    ]
+   }
+  ]
+ }
+}
