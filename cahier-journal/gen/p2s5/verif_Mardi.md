@@ -1,0 +1,11 @@
+# Mardi 1er décembre 2026 (P2 S5) : vérifications
+
+Préparé le lundi 30 novembre 2026 vers 18 h (heure de Paris), tâche planifiée. Jour de classe confirmé : zone A, vacances de Noël du samedi 19 décembre 2026 au lundi 4 janvier 2027 (education.gouv.fr), aucun jour férié ni pont le 1er décembre.
+
+- Construit avec `node src/build_jour.js p2s5 Mardi` à partir de `src/p2s5/mardi.js` (nouveau) et de `gen/p2s5/` (générés dimanche, sans modification). Figure : `img/fil_electrique.png` (`python3 src/p2s5/figures_mardi.py`).
+- Cadrage (12 novembre) : 8h30 verbe du jour (monter), 8h40 dictée réflexive, 8h55 calcul mental (15 tables + 5 procédures), 9h10 grammaire (chaînes d'accord dans le GN 1/3 : observation), 9h55 problème du jour, 10h30 maths (formulation et institutionnalisation), 11h10-11h30 lecture documentaire (P2 : électricité), 11h30 anglais 30 min (Stick Man), 13h30-13h50 orthographe (constats, trace, mémorisation des dix mots), 13h50-15h00 EPS (parcours + lutte), 15h00-15h45 arts plastiques, 15h45-16h00 conjugaison (entraînement). Conforme.
+- `python3 src/p2s5/verif_mardi.py` : 110 vérifications en fractions exactes (exercices CM1 et CM2 d'écriture à virgule, vrai / faux, rangs, monnaie, rappels 2 627 et 14 736, 30 calculs de la série, 24 procédures, 9 étapes du problème du jour : 2,50 € ; 78,80 € ; 0,35 €), 0 erreur.
+- Corpus de grammaire : GN des chapitres 10 à 15 repris de lucy-lost/plan_P2.md (relevés déjà vérifiés) ; « un petit bonhomme » écarté (pluriel irrégulier).
+- Texte documentaire « Conducteurs et isolants » écrit pour la classe ; le graphite n'y figure pas (résultat de l'expérience de jeudi). Œuvre d'arts plastiques vérifiée : Claude Monet, « Les Rochers de Belle-Île, la Côte sauvage », 1886, musée d'Orsay.
+- PDF (LibreOffice) : séances 11 pages, fiches élèves 12 pages (une fiche par page ; document de lecture et questions à imprimer en recto verso), problème du jour 3 pages ; chaque page contrôlée : pas de débordement (fiche de grammaire resserrée sur une page), pas de page blanche, pas de « undefined ».
+- En attente : relevés de la chasse au mot du mardi (chapitre 15) ; formes de la colonne ⚠ relevées dans Lucy Lost ; album Stick Man et flashcards de la partie lue ; reproduction de Monet à projeter.
