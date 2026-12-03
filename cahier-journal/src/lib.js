@@ -73,7 +73,7 @@ function table(widths, rows, o = {}) {
 function bandeau(txt, fill, o = {}) {
   return new Table({
     width: { size: o.w || W, type: WidthType.DXA }, columnWidths: [o.w || W], layout: TableLayoutType.FIXED,
-    rows: [new TableRow({ children: [cell([P(txt, { bold: true, size: o.size || 24, color: o.color, font: o.font, after: 0 })], o.w || W, { fill })] })],
+    rows: [new TableRow({ children: [cell([P(txt, { bold: true, size: o.size || 24, color: o.color, font: o.font, after: 0, keepNext: o.keepNext })], o.w || W, { fill })] })],
   });
 }
 const vide = (after = 80) => new Paragraph({ children: [], spacing: { after } });
@@ -149,7 +149,7 @@ async function planning(week, file) {
 // ---------- Séances détaillées d'une journée ----------
 function blocSeance(s, idx) {
   const out = [];
-  out.push(bandeau(`${s.h} · ${s.dom}${s.titre ? ' — ' + s.titre : ''}`, DOM_COL[s.dom] || C.gris, { size: 22 }));
+  out.push(bandeau(`${s.h} · ${s.dom}${s.titre ? ' — ' + s.titre : ''}`, DOM_COL[s.dom] || C.gris, { size: 22, keepNext: true }));
   const w2 = [2100, W - 2100];
   const info = [];
   if (s.comp) info.push(['Compétence', s.comp]);
