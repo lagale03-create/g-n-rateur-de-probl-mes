@@ -32,7 +32,7 @@ export const kermesse: Contexte = {
     durees: {
       mots: {
         lieu: "à la kermesse", qui: { s: "la fête", g: "f" }, a1: { s: "le spectacle des maternelles", g: "m" },
-        a2: { s: "les jeux", g: "m" }, a3: { s: "la tombola", g: "f" }, limite: "L'école ferme ses portes à",
+        a2: { s: "le grand jeu", g: "m" }, a3: { s: "la tombola", g: "f" }, limite: "L'école ferme ses portes à",
       },
     },
     fraction: {

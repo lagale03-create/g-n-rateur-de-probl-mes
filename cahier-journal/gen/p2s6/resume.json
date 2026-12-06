@@ -1,0 +1,303 @@
+{
+ "numero": 13,
+ "titre": "Durées",
+ "graine": "CJ-P2S6",
+ "Lundi": {
+  "1": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "À la kermesse, la fête commence à 11 h 15. Le spectacle des maternelles dure 15 min. Ensuite, le grand jeu dure 1 h 15.",
+    "question": "À quelle heure tout se termine-t-il ?",
+    "guidees": [
+     "À quelle heure le spectacle des maternelles se termine-t-il ?",
+     "À quelle heure tout se termine-t-il ?"
+    ],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 11 h 15 + 15 min = 11 h 30 (fin du spectacle des maternelles)",
+     "Durée : 11 h 30 + 1 h 15 = 12 h 45 (fin du grand jeu)"
+    ],
+    "reponse": "Tout se termine à 12 h 45.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "À la kermesse, la fête commence à 8 h 40. Le spectacle des maternelles dure 1 h 30. Ensuite, le grand jeu dure 40 min. Enfin, la tombola dure 50 min.",
+    "question": "À quelle heure tout se termine-t-il ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 8 h 40 + 1 h 30 = 10 h 10 (fin du spectacle des maternelles)",
+     "Durée : 10 h 10 + 40 min = 10 h 50 (fin du grand jeu)",
+     "Durée : 10 h 50 + 50 min = 11 h 40 (fin de la tombola)"
+    ],
+    "reponse": "Tout se termine à 11 h 40.",
+    "parasites": []
+   }
+  ],
+  "3": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "À la kermesse, la fête commence à 10 h 25. Le spectacle des maternelles dure 35 min. La cour de l'école mesure 42 m de long. La première kermesse de l'école a eu lieu en 1972. Ensuite, le grand jeu dure 1 h 15. Enfin, la tombola dure 25 min. L'école ferme ses portes à 13 h 20.",
+    "question": "Combien de temps reste-t-il entre la fin et 13 h 20 ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 10 h 25 + 35 min = 11 h (fin du spectacle des maternelles)",
+     "Durée : 11 h + 1 h 15 = 12 h 15 (fin du grand jeu)",
+     "Durée : 12 h 15 + 25 min = 12 h 40 (fin de la tombola)",
+     "Durée : 13 h 20 − 12 h 40 = 40 min (temps qui reste)"
+    ],
+    "reponse": "Il reste 40 min entre la fin et 13 h 20.",
+    "parasites": [
+     "La cour de l'école mesure 42 m de long.",
+     "La première kermesse de l'école a eu lieu en 1972."
+    ]
+   }
+  ]
+ },
+ "Mardi": {
+  "1": [
+   {
+    "contexte": "À la cantine",
+    "enonce": "À la cantine, le service commence à 10 h 30. Le premier service dure 45 min. Ensuite, le nettoyage des tables dure 15 min.",
+    "question": "À quelle heure tout se termine-t-il ?",
+    "guidees": [
+     "À quelle heure le premier service se termine-t-il ?",
+     "À quelle heure tout se termine-t-il ?"
+    ],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 10 h 30 + 45 min = 11 h 15 (fin du premier service)",
+     "Durée : 11 h 15 + 15 min = 11 h 30 (fin du nettoyage des tables)"
+    ],
+    "reponse": "Tout se termine à 11 h 30.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "À la cantine",
+    "enonce": "À la cantine, le service commence à 11 h 05. Le premier service dure 55 min. Ensuite, le nettoyage des tables dure 45 min. Enfin, le second service dure 1 h 50.",
+    "question": "À quelle heure tout se termine-t-il ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 11 h 05 + 55 min = 12 h (fin du premier service)",
+     "Durée : 12 h + 45 min = 12 h 45 (fin du nettoyage des tables)",
+     "Durée : 12 h 45 + 1 h 50 = 14 h 35 (fin du second service)"
+    ],
+    "reponse": "Tout se termine à 14 h 35.",
+    "parasites": []
+   }
+  ],
+  "3": [
+   {
+    "contexte": "À la cantine",
+    "enonce": "À la cantine, le service commence à 9 h 25. Le premier service dure 1 h 05. Ensuite, le nettoyage des tables dure 35 min. La cantine accueille les élèves à partir de 11 h 45. Enfin, le second service dure 45 min. La classe reprend à 12 h 40.",
+    "question": "Combien de temps reste-t-il entre la fin et 12 h 40 ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 9 h 25 + 1 h 05 = 10 h 30 (fin du premier service)",
+     "Durée : 10 h 30 + 35 min = 11 h 05 (fin du nettoyage des tables)",
+     "Durée : 11 h 05 + 45 min = 11 h 50 (fin du second service)",
+     "Durée : 12 h 40 − 11 h 50 = 50 min (temps qui reste)"
+    ],
+    "reponse": "Il reste 50 min entre la fin et 12 h 40.",
+    "parasites": [
+     "La cantine accueille les élèves à partir de 11 h 45."
+    ]
+   }
+  ]
+ },
+ "Jeudi": {
+  "1": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "À la kermesse, la fête commence à 8 h 30. Le spectacle des maternelles dure 45 min. Ensuite, il y a le grand jeu. Tout se termine à 9 h 45.",
+    "question": "Combien de temps dure le grand jeu ?",
+    "guidees": [
+     "À quelle heure le spectacle des maternelles se termine-t-il ?",
+     "Combien de temps dure le grand jeu ?"
+    ],
+    "situations": [
+     "Durée",
+     "Différence"
+    ],
+    "etapes": [
+     "Durée : 8 h 30 + 45 min = 9 h 15 (fin du spectacle des maternelles)",
+     "Différence : 9 h 45 − 9 h 15 = 30 min (durée du grand jeu)"
+    ],
+    "reponse": "Le grand jeu dure 30 min.",
+    "parasites": []
+   },
+   {
+    "contexte": "À la cantine",
+    "enonce": "À la cantine, voici le programme du service. Le premier service dure 1 h. Ensuite, le nettoyage des tables dure 30 min. Tout se termine à 11 h 15.",
+    "question": "À quelle heure le service a-t-il commencé ?",
+    "guidees": [
+     "À quelle heure le premier service se termine-t-il ?",
+     "À quelle heure le service a-t-il commencé ?"
+    ],
+    "situations": [
+     "Différence"
+    ],
+    "etapes": [
+     "Différence : 11 h 15 − 30 min = 10 h 45 (fin du premier service)",
+     "Différence : 10 h 45 − 1 h = 9 h 45 (heure de début)"
+    ],
+    "reponse": "Le service a commencé à 9 h 45.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "À la kermesse, voici le programme de la fête. Le spectacle des maternelles dure 30 min. Ensuite, le grand jeu dure 50 min. Enfin, la tombola dure 1 h 05. La première kermesse de l'école a eu lieu en 1992. Tout se termine à 12 h 15.",
+    "question": "À quelle heure la fête a-t-elle commencé ?",
+    "guidees": [],
+    "situations": [
+     "Différence"
+    ],
+    "etapes": [
+     "Différence : 12 h 15 − 1 h 05 = 11 h 10 (fin du grand jeu)",
+     "Différence : 11 h 10 − 50 min = 10 h 20 (fin du spectacle des maternelles)",
+     "Différence : 10 h 20 − 30 min = 9 h 50 (heure de début)"
+    ],
+    "reponse": "La fête a commencé à 9 h 50.",
+    "parasites": [
+     "La première kermesse de l'école a eu lieu en 1992."
+    ]
+   },
+   {
+    "contexte": "À la cantine",
+    "enonce": "À la cantine, voici le programme du service. Le premier service dure 30 min. Ensuite, le nettoyage des tables dure 15 min. Enfin, le second service dure 1 h 35. Tout se termine à 13 h 30.",
+    "question": "À quelle heure le service a-t-il commencé ?",
+    "guidees": [],
+    "situations": [
+     "Différence"
+    ],
+    "etapes": [
+     "Différence : 13 h 30 − 1 h 35 = 11 h 55 (fin du nettoyage des tables)",
+     "Différence : 11 h 55 − 15 min = 11 h 40 (fin du premier service)",
+     "Différence : 11 h 40 − 30 min = 11 h 10 (heure de début)"
+    ],
+    "reponse": "Le service a commencé à 11 h 10.",
+    "parasites": []
+   }
+  ],
+  "3": [
+   {
+    "contexte": "La kermesse",
+    "enonce": "À la kermesse, voici le programme de la fête. La cour de l'école mesure 38 m de long. Le spectacle des maternelles dure 55 min. Ensuite, le grand jeu dure 30 min. La première kermesse de l'école a eu lieu en 1995. Enfin, la tombola dure 1 h 40. Tout se termine à 16 h 40.",
+    "question": "À quelle heure la fête a-t-elle commencé ?",
+    "guidees": [],
+    "situations": [
+     "Différence"
+    ],
+    "etapes": [
+     "Différence : 16 h 40 − 1 h 40 = 15 h (fin du grand jeu)",
+     "Différence : 15 h − 30 min = 14 h 30 (fin du spectacle des maternelles)",
+     "Différence : 14 h 30 − 55 min = 13 h 35 (heure de début)"
+    ],
+    "reponse": "La fête a commencé à 13 h 35.",
+    "parasites": [
+     "La cour de l'école mesure 38 m de long.",
+     "La première kermesse de l'école a eu lieu en 1995."
+    ]
+   },
+   {
+    "contexte": "À la cantine",
+    "enonce": "À la cantine, voici le programme du service. Le restaurant scolaire a été rénové en 1995. La cantine accueille les élèves à partir de 12 h. Le premier service dure 35 min. Ensuite, le nettoyage des tables dure 1 h 05. Enfin, le second service dure 1 h 20. Tout se termine à 12 h 40.",
+    "question": "À quelle heure le service a-t-il commencé ?",
+    "guidees": [],
+    "situations": [
+     "Différence"
+    ],
+    "etapes": [
+     "Différence : 12 h 40 − 1 h 20 = 11 h 20 (fin du nettoyage des tables)",
+     "Différence : 11 h 20 − 1 h 05 = 10 h 15 (fin du premier service)",
+     "Différence : 10 h 15 − 35 min = 9 h 40 (heure de début)"
+    ],
+    "reponse": "Le service a commencé à 9 h 40.",
+    "parasites": [
+     "Le restaurant scolaire a été rénové en 1995.",
+     "La cantine accueille les élèves à partir de 12 h."
+    ]
+   }
+  ]
+ },
+ "Vendredi": {
+  "1": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, le groupe de cavaliers commence à 11 h 15. Le pansage des poneys dure 15 min. Ensuite, la leçon dans le manège dure 30 min.",
+    "question": "À quelle heure tout se termine-t-il ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 11 h 15 + 15 min = 11 h 30 (fin du pansage des poneys)",
+     "Durée : 11 h 30 + 30 min = 12 h (fin de la leçon dans le manège)"
+    ],
+    "reponse": "Tout se termine à 12 h.",
+    "parasites": []
+   }
+  ],
+  "2": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, le groupe de cavaliers commence à 11 h. Le pansage des poneys dure 1 h 15. Ensuite, la leçon dans le manège dure 55 min. Enfin, la balade dure 30 min.",
+    "question": "À quelle heure tout se termine-t-il ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 11 h + 1 h 15 = 12 h 15 (fin du pansage des poneys)",
+     "Durée : 12 h 15 + 55 min = 13 h 10 (fin de la leçon dans le manège)",
+     "Durée : 13 h 10 + 30 min = 13 h 40 (fin de la balade)"
+    ],
+    "reponse": "Tout se termine à 13 h 40.",
+    "parasites": []
+   }
+  ],
+  "3": [
+   {
+    "contexte": "Au centre équestre",
+    "enonce": "Au centre équestre, le groupe de cavaliers commence à 12 h 55. Les cours commencent à 9 h. Le pansage des poneys dure 45 min. Ensuite, la leçon dans le manège dure 1 h 05. Enfin, la balade dure 45 min. Les parents arrivent à 16 h 35.",
+    "question": "Combien de temps reste-t-il entre la fin et 16 h 35 ?",
+    "guidees": [],
+    "situations": [
+     "Durée"
+    ],
+    "etapes": [
+     "Durée : 12 h 55 + 45 min = 13 h 40 (fin du pansage des poneys)",
+     "Durée : 13 h 40 + 1 h 05 = 14 h 45 (fin de la leçon dans le manège)",
+     "Durée : 14 h 45 + 45 min = 15 h 30 (fin de la balade)",
+     "Durée : 16 h 35 − 15 h 30 = 1 h 05 (temps qui reste)"
+    ],
+    "reponse": "Il reste 1 h 05 entre la fin et 16 h 35.",
+    "parasites": [
+     "Les cours commencent à 9 h."
+    ]
+   }
+  ]
+ }
+}

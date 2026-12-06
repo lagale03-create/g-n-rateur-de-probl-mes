@@ -1,0 +1,11 @@
+# P2 S6 (7-11 décembre 2026) : planning
+
+Préparé le dimanche 6 décembre 2026 (tâche planifiée). Semaine de classe complète : zone A, vacances de Noël du samedi 19 décembre 2026 au lundi 4 janvier 2027 (education.gouv.fr) ; aucun jour férié.
+
+- Problème du jour : `npx tsx scripts/cahier.ts 13 CJ-P2S6 cahier-journal/gen/p2s6 durees "Durées"` (cadrage : durées, anticipation). Les 15 réponses recalculées en minutes (heure de fin, heure de début à rebours, durée manquante, temps restant) : aucune erreur.
+- Correction du générateur : contexte « kermesse », facette durées, « les jeux dure » devenait faux (accord) ; l'activité devient « le grand jeu » (src/data/contextes/kermesse.ts). 424 tests passent.
+- Calcul mental : `calcmental.py CJ-P2S6-<Jour> 6,7 6,7` (mardi, vendredi ; tables de 6 et 7 = TABLES[S13]) ; `procedures.py CJ-P2S6-<Jour> 2 <CM1|CM2> 12`. 156 calculs revérifiés en fractions exactes : aucune erreur.
+- Contenus : cadrage (maths P2 S6 comparer, ranger, encadrer des décimaux, CM2 intercaler ; problème du jour durées), plan_P2.md (pivot ch. 20, ch. 21 à 24 à la maison, débat, vigilance, corpus de GN ch. 15-16), annee/gen_annee.py S13 (verbes et phrases, phrases inductrices « Il resta de glace. » / « Tout bascula. », fiche de son 10, grammaire 2/3, conjugaison verbes en -ir, géométrie « Espace : déplacements codés », EMC laïcité), data3.py (histoire Napoléon, activités de lecture S13).
+- Décisions : sciences, étape « jeu électrique » (S14 de data3) puisque conducteurs et isolants ont été faits en S5 ; dix mots : 6 du son sans ceux déjà appris (temps, ensemble), dehors et partout (invariables de lieu), empereur et courant (disciplines), CM2 + lentement, l'entrée ; corpus en / em de 40 mots + 6 intrus ; support du mardi : documentaire « le courant du secteur est dangereux » (relier texte, schéma, légende) ; anglais : fin de Stick Man (Noël) et Christmas words.
+- Temps forts : 9 décembre, journée de la laïcité (EMC jeudi 10) ; 10 décembre, journée des droits de l'homme. Lien La main à la pâte « Construisons un jeu électrique » ouvert et vérifié ; lien DANE Nancy-Metz « Napoléon » non joignable ce matin (cité sans adresse).
+- PDF : 4 pages paysage, pas de page blanche (une première version en avait une : chapeau raccourci), pas de « undefined ».
