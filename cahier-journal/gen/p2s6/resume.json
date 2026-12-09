@@ -148,7 +148,7 @@
    },
    {
     "contexte": "À la cantine",
-    "enonce": "À la cantine, voici le programme du service. Le premier service dure 1 h. Ensuite, le nettoyage des tables dure 30 min. Tout se termine à 11 h 15.",
+    "enonce": "À la cantine, voici le programme du service. Le premier service dure 1 h. Ensuite, le nettoyage des tables dure 30 min. Tout se termine à 13 h 15.",
     "question": "À quelle heure le service a-t-il commencé ?",
     "guidees": [
      "À quelle heure le premier service se termine-t-il ?",
@@ -158,10 +158,10 @@
      "Différence"
     ],
     "etapes": [
-     "Différence : 11 h 15 − 30 min = 10 h 45 (fin du premier service)",
-     "Différence : 10 h 45 − 1 h = 9 h 45 (heure de début)"
+     "Différence : 13 h 15 − 30 min = 12 h 45 (fin du premier service)",
+     "Différence : 12 h 45 − 1 h = 11 h 45 (heure de début)"
     ],
-    "reponse": "Le service a commencé à 9 h 45.",
+    "reponse": "Le service a commencé à 11 h 45.",
     "parasites": []
    }
   ],
@@ -223,21 +223,21 @@
    },
    {
     "contexte": "À la cantine",
-    "enonce": "À la cantine, voici le programme du service. Le restaurant scolaire a été rénové en 1995. La cantine accueille les élèves à partir de 12 h. Le premier service dure 35 min. Ensuite, le nettoyage des tables dure 1 h 05. Enfin, le second service dure 1 h 20. Tout se termine à 12 h 40.",
+    "enonce": "À la cantine, voici le programme du service. Le restaurant scolaire a été rénové en 1995. La salle à manger compte 24 tables. Le premier service dure 35 min. Ensuite, le nettoyage des tables dure 1 h 05. Enfin, le second service dure 1 h 20. Tout se termine à 14 h 40.",
     "question": "À quelle heure le service a-t-il commencé ?",
     "guidees": [],
     "situations": [
      "Différence"
     ],
     "etapes": [
-     "Différence : 12 h 40 − 1 h 20 = 11 h 20 (fin du nettoyage des tables)",
-     "Différence : 11 h 20 − 1 h 05 = 10 h 15 (fin du premier service)",
-     "Différence : 10 h 15 − 35 min = 9 h 40 (heure de début)"
+     "Différence : 14 h 40 − 1 h 20 = 13 h 20 (fin du nettoyage des tables)",
+     "Différence : 13 h 20 − 1 h 05 = 12 h 15 (fin du premier service)",
+     "Différence : 12 h 15 − 35 min = 11 h 40 (heure de début)"
     ],
-    "reponse": "Le service a commencé à 9 h 40.",
+    "reponse": "Le service a commencé à 11 h 40.",
     "parasites": [
      "Le restaurant scolaire a été rénové en 1995.",
-     "La cantine accueille les élèves à partir de 12 h."
+     "La salle à manger compte 24 tables."
     ]
    }
   ]
