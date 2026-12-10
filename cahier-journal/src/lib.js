@@ -65,7 +65,7 @@ function table(widths, rows, o = {}) {
       children: r.map((c, j) => {
         if (c && c.__cell) return c.__cell(widths, j);
         const head = o.head && i === 0;
-        return cell(c ?? '', widths[j], { font: o.font, size: o.size, bold: head, fill: head ? (o.headFill || C.bleuClair) : (o.fills && o.fills[i]) });
+        return cell(c ?? '', widths[j], { font: o.font, size: o.size, bold: head, keepNext: head || undefined, fill: head ? (o.headFill || C.bleuClair) : (o.fills && o.fills[i]) });
       }),
     })),
   });

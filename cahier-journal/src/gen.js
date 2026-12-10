@@ -65,7 +65,7 @@ function seanceProbleme(dir, jour, h) {
     comp: 'Résoudre des problèmes à étapes (programmes 2025) ; nommer les situations (Vergnaud, Houdement)',
     obj: eval_ ? `Résoudre seul un problème du même type que ceux de la semaine, dans un nouveau contexte.` : `Résoudre un problème à étapes : ${MOMENT[jour]}. Situations en jeu : ${sit}.`,
     crit: eval_ ? ['les étapes sont écrites', 'la phrase réponse est juste'] : ['chaque étape est nommée et calculée', 'la phrase réponse répond à la question', '★★★ : les données inutiles sont surlignées'],
-    mat: `Fichier « problème du jour » du générateur (graine ${graine}) : ★ CM1 fragiles (questions guidées), ★★ CM1, ★★★ CM2`,
+    mat: `Fichier « problème du jour » du générateur (graine ${graine}) : ★ ${eval_ ? 'énoncé plus court' : 'CM1 fragiles (questions guidées)'}, ★★ CM1, ★★★ CM2`,
     fiche: 'Fichier séparé du générateur : imprimer la section de chaque niveau',
     phases: eval_ ? [
       ['Consigne', '2 min', 'Distribue la fiche de chaque niveau ; pas d\'aide sur la démarche.', 'Lisent'],
@@ -75,7 +75,7 @@ function seanceProbleme(dir, jour, h) {
       ['Recherche', '10 min', jour === 'Jeudi' ? 'Rappelle le problème de lundi : même histoire, mais on cherche autre chose.' : 'Passe auprès des ★ : questions guidées une par une.', 'Cherchent, écrivent les étapes'],
       ['Mise en commun', '7 min', 'Fait nommer les situations (réitération, retrait…) et compare deux procédures.', 'Expliquent, corrigent'],
     ],
-    diff: [['★', 'questions guidées, une ligne de réponse par étape'], ['★★★', 'données parasites à éliminer, plus d\'étapes']].concat(jour === 'Jeudi' ? [['Rapides', 'problème 2 en défi']] : []),
+    diff: [['★', eval_ ? 'énoncé à deux étapes, lu par l\'enseignant sur demande' : 'questions guidées, une ligne de réponse par étape'], ['★★★', 'données parasites à éliminer, plus d\'étapes']].concat(jour === 'Jeudi' ? [['Rapides', 'problème 2 en défi']] : []),
     corrige: corr,
   };
 }
