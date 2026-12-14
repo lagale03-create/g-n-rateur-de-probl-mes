@@ -79,10 +79,30 @@ MATHS.note = MATHS.note + ' Séance prévue lundi 14 décembre, non faite (bilan
 MATHS.corrige = MATHS.corrige.map((c, i) => i === 0 ? c.replace(' Flash : selon les droites projetées.', ' Rappel : 1,35 = 1 + 3/10 + 5/100 = 135/100 ; 1,35 < 1,5 (3 dixièmes < 5 dixièmes).') : c);
 const FICHES_MATHS = clone(LUNDI.fiches.filter(f => f.dom === 'Mathématiques'));
 
+// ---------- Orthographe : son [ɑ̃] en, em (fiche 10, P2 S6), 1/4 ----------
+// Demande de Pierre (lundi 14 décembre, 18 h) : le son n'a été travaillé ni en P2 S6 (Pierre malade, la remplaçante ne l'a pas fait)
+// ni lundi 14. Mardi repart donc sur le son « en » (fiche 10 de P2 S6), et non sur [ɔ̃] on, om (fiche 11), décalé.
+// Séance et fiches reprises de p2s6/lundi.js (corpus et corrigés vérifiés par p2s6/verif_lundi.py), adaptées à 20 min.
+const S6 = require('../p2s6/lundi');
+const O6 = require('../p2s6/ortho');
+const ORTHO = clone(S6.seances.find(s => s.dom === 'Orthographe'));
+ORTHO.h = '13h30-13h50';
+ORTHO.titre = 'le son [ɑ̃] (1/4) : en, em, le grand corpus, chercher et classer (fiche 10, non faite la semaine dernière)';
+ORTHO.ref = ORTHO.ref.replace('S13', 'S13, fiche 10') + ' ; cadrage : orthographe le mardi 13h30-13h50 ; Éduscol (dix mots, mémorisation explicite le mardi)';
+ORTHO.phases = [
+  ['Remémoration', '2 min', 'Dictée flash de trois mots de la fiche 9 (an, am) : encore, chambre, quand.', 'Écrivent, vérifient au répertoire'],
+  ['Classement en groupes', '10 min', ORTHO.phases.find(p => p[0] === 'Classement en groupes')[2], 'Lisent, classent, nomment leurs groupes'],
+  ['Premier partage', '3 min', 'Chaque groupe annonce ses groupes et ses intrus ; l\'enseignant note au tableau sans trancher ; garder les feuilles pour la séance des constats et de la trace.', 'Annoncent, comparent'],
+  ['Copie flash', '2 min', 'Montre les dix mots 10 secondes, mot par mot, puis les cache : ' + O6.dixMots.join(', ') + ' ; CM2 : + ' + O6.cm2Plus.join(', ') + '.', 'Regardent, épellent dans leur tête, écrivent'],
+  ['Mémorisation', '3 min', 'Pour les six premiers mots : regarder, épeler les yeux fermés, cacher, écrire, vérifier.', 'Épellent, écrivent, vérifient'],
+];
+ORTHO.note = 'Changement du lundi 14 décembre au soir, à la demande de Pierre : le son de la semaine dernière ([ɑ̃] en, em, fiche 10) n\'a pas été travaillé (remplacement), ni le son de cette semaine lundi. On repart donc sur « en » ; le son [ɔ̃] on, om (fiche 11) est décalé. Suite (constats et trace, dictée des dix mots) : jeudi et vendredi si la place le permet, sinon à la rentrée ; c\'est la préparation de jeudi qui la placera. Piège principal : -ent de « vent » (on l\'entend) / « ils tremblent » (muet).';
+const FICHES_ORTHO = clone(S6.fiches.filter(f => f.dom === 'Orthographe'));
+
 module.exports = {
   jour: 'Mardi', date: '15 décembre', num: '02',
   fichierProbleme: 'Mardi_deux_series.docx',
-  lead: 'Journée réajustée d\'après le bilan de lundi : verbe partir et participe passé avec être (« sont partis ») en dictée réflexive, série des tables de 3 et 9, institutionnalisation des chaînes d\'accord du GN et de l\'adjectif (trace écrite), les DEUX séries du problème du jour (monnaie rendue à 9h55, durées à 10h30), la recherche « au marché de Noël » reportée de lundi, lecture offerte du « Vilain petit canard » d\'Andersen et lancement de la lecture à la maison des chapitres 21 à 24 de Lucy Lost pour jeudi, constats et trace du son [ɔ̃], fin du cycle de lutte, questions de l\'interview en anglais, frottages, bilan du présent sur ardoise.',
+  lead: 'Journée réajustée d\'après le bilan de lundi : verbe partir et participe passé avec être (« sont partis ») en dictée réflexive, série des tables de 3 et 9, institutionnalisation des chaînes d\'accord du GN et de l\'adjectif (trace écrite), les DEUX séries du problème du jour (monnaie rendue à 9h55, durées à 10h30), la recherche « au marché de Noël » reportée de lundi, lecture offerte du « Vilain petit canard » d\'Andersen et lancement de la lecture à la maison des chapitres 21 à 24 de Lucy Lost pour jeudi, grand corpus du son [ɑ̃] en, em (son de la semaine dernière, non fait), fin du cycle de lutte, questions de l\'interview en anglais, frottages, bilan du présent sur ardoise.',
   externes: [
     ['Lecture', '« Le vilain petit canard » (Andersen, traduction de David Soldi, 1876, domaine public) : https://fr.wikisource.org/wiki/Contes_d%E2%80%99Andersen/Le_Vilain_Petit_Canard', 'à imprimer'],
     ['Lecture', 'Lucy Lost, chapitres 21 à 24 à emporter à la maison : textes adaptés Lucy-Lost/1_Textes_adaptes/21 à 24_Lucy-Lost_chapitre.docx (●, ●●, ●●●, selon le niveau de chaque élève) et audio pour les N1 (par le moyen habituel de la classe)', '● ●● ●●●'],
@@ -104,8 +124,8 @@ module.exports = {
         ['Binômes', '4 min', '« Comparez, entourez ce qui diffère, mettez-vous d\'accord et préparez une justification. »', 'Discutent, justifient'],
         ['Collectif', '8 min', 'Écrit les variantes sans juger. Fait entourer l\'auxiliaire : sont (être). « Qui est parti ? » les pêcheurs : masculin pluriel, flèche du sujet vers partis. Test : « La pêcheuse est partie », « Le pêcheur est parti » : le participe change avec le sujet, comme un adjectif. « sont » ou « son » ? On dit « étaient partis » : c\'est le verbe être ; « son » se remplace par « mon » (son bateau, mon bateau). « leur » : un seul bateau, donc leur sans s (leurs bateaux : plusieurs).', 'Entourent, tracent la flèche, remplacent, justifient par l\'affiche'],
       ],
-      corrige: [PHRASE, 'Erreurs attendues : « son partis » ou « ont partis » (homophones), « parti » (accord oublié), « partie » ou « parties » (féminin), « partient » (confusion avec le présent), « pécheurs » ou « pêcheur » (accent, pluriel), « leurs bateau » (leur accordé à tort), « la mère » (homophone : on parle de l\'eau, pas de la maman).', 'Pièges : [ɔ̃] dans « sont » (on + t muet : son de la semaine) ; ê de pêcheur (la pêche).'],
-      note: 'Phrase changée ce soir : la phrase prévue (« Oncle Billy est parti en mer sur son bateau. ») aurait annoncé un événement du chapitre 25, alors que la classe est au chapitre 20. La nouvelle phrase garde le verbe du jour, le participe passé avec être et le son [ɔ̃] ; elle entre aussi dans la dictée bilan de vendredi.',
+      corrige: [PHRASE, 'Erreurs attendues : « son partis » ou « ont partis » (homophones), « parti » (accord oublié), « partie » ou « parties » (féminin), « partient » (confusion avec le présent), « pécheurs » ou « pêcheur » (accent, pluriel), « leurs bateau » (leur accordé à tort), « la mère » (homophone : on parle de l\'eau, pas de la maman).', 'Pièges : « sont » (t muet) ; [ɑ̃] dans « en » (son repris cet après-midi) ; ê de pêcheur (la pêche).'],
+      note: 'Phrase changée ce soir : la phrase prévue (« Oncle Billy est parti en mer sur son bateau. ») aurait annoncé un événement du chapitre 25, alors que la classe est au chapitre 20. La nouvelle phrase garde le verbe du jour et le participe passé avec être ; elle entre aussi dans la dictée bilan de vendredi.',
     },
     { h: '8h55-9h10', dom: 'Calcul mental' },
     {
@@ -172,41 +192,7 @@ module.exports = {
       ],
       note: 'Bilan du 14 décembre : la classe est au chapitre 20 ; pas de nouveau chapitre en classe aujourd\'hui. Les chapitres 21 à 24 sont lus à la maison pour jeudi 17 (rappel collectif et frise, puis chapitre 25 temps 1-2). Le conte d\'Andersen montre la moquerie et l\'exclusion : lien possible avec l\'EVAR de jeudi (amitié et respect). Le passage de la chasse (oiseaux tués) peut être raccourci. Ne pas faire le lien avec un personnage de Lucy Lost aujourd\'hui : c\'est l\'objet du temps 1 du chapitre 25, jeudi. Si un élève ne peut pas lire à la maison (pas d\'adulte, pas d\'appareil pour l\'audio), lui proposer un temps de lecture jeudi matin à l\'accueil ou à la récréation de mardi après-midi.',
     },
-    {
-      h: '13h30-13h50', dom: 'Orthographe', titre: 'le son [ɔ̃] (2/4) : des constats à la règle, trace ; sont / ont / son ; mémorisation des dix mots',
-      comp: 'Orthographe lexicale : correspondances phonème-graphèmes, régularités de position ; homophones grammaticaux ; écrire sans erreur les mots fréquents (programmes 2025, Éduscol)',
-      obj: 'À partir du classement de lundi, formuler des constats (on presque partout ; om devant b et p ; on suivi d\'une lettre muette à la fin ; nom, prénom ; on, om qui ne font pas [ɔ̃] devant n, m ou une voyelle), les éprouver et écrire la trace ; distinguer sont, ont, son ; morphologie : la famille fait entendre la lettre muette. Mémoriser les dix mots.',
-      crit: ['la règle om devant b, p est justifiée par trois mots', 'trois mots avec une lettre muette finale et un mot de leur famille', 'les six phrases sont / ont / son justes (CM1 : 4 sur 6)', 'les intrus sont expliqués'],
-      mat: 'Feuilles « Notre classement : on ou om ? » de lundi ; fiche « Le son [ɔ̃] on, om : des constats à la règle » ; affiche des dix mots ; répertoire orthographique',
-      ref: 'Démarche inductive (Brissaud et Cogis : observer, classer, formuler, éprouver) ; Catach ; Éduscol (dix mots, mémorisation explicite le mardi) ; cadrage : orthographe le mardi 13h30-13h50',
-      fiche: 'Tous',
-      coop: 'Binômes : on répond aux questions avec la feuille de classement de son groupe ; un porte-parole par question',
-      phases: [
-        ['Rappel', '2 min', 'Affiche le classement de la classe (corrigé de lundi) : on, om × fin, fin avec lettre muette, dans le mot ; les six intrus.', 'Vérifient la feuille de leur groupe'],
-        ['Constats en binômes', '5 min', 'Distribue la fiche : questions 1 à 4 (CM2 : + 5).', 'Répondent'],
-        ['Mise en commun', '4 min', 'Recueille les constats ; met à l\'épreuve : tomber, l\'ombre, compter (om devant b, p) ; le nom, le prénom (om à la fin, rares) ; bonne, pomme, téléphone (on n\'entend plus [ɔ̃]). Morphologie : long → longue ; rond → ronde ; le nom → nommer. Puis sont / ont / son : on remplace par « étaient », « avaient », « mon ».', 'Proposent, contestent avec des exemples'],
-        ['Trace et entraînement', '5 min', 'Écrit la trace ; question 6 (sont / ont / son) ; elle sera mise à l\'épreuve jeudi dans la dictée réflexive (« Le lapin a sauté par-dessus le pont. »).', 'Complètent la trace, font la question 6'],
-        ['Mémorisation des dix mots', '4 min', 'Pour chaque mot : regarder, épeler les yeux fermés, cacher, écrire, vérifier. ' + O.dixMots.join(', ') + ' ; CM2 : + ' + O.cm2Plus.join(', ') + '.', 'Épellent, écrivent, vérifient'],
-      ],
-      diff: [['Table d\'appui', 'questions 1 à 4 et phrases 1 à 4 de la question 6, classement corrigé sous les yeux ; les six premiers mots'], ['CM2', 'question 5 : familles de mots (la lettre muette)']],
-      trace: [
-        'Le son [ɔ̃] s\'écrit presque toujours on : le monde, contre, la question, le garçon.',
-        'Devant b et p, on écrit om : tomber, l\'ombre, compter, le nombre.',
-        'À la fin d\'un mot, on trouve on, souvent suivi d\'une lettre muette : le pont, le fond, long, ils sont. Rares : le nom, le prénom (om).',
-        '⚠ Quand on ou om est suivi de n, de m ou d\'une voyelle, on n\'entend plus [ɔ̃] : bonne, pomme, téléphone.',
-        'La famille de mots fait entendre la lettre muette : long → longue ; rond → ronde ; le nom → nommer.',
-        '⚠ ils sont (être : ils étaient) · ils ont (avoir : ils avaient) · son bateau (déterminant : mon bateau).',
-      ],
-      corrige: [
-        `1. Mots en om du corpus : ${OM.join(', ')} ; après om : b ou p (sauf nom, à la fin du mot).`,
-        `2. Fin de mot avec une lettre muette : ${MUET.join(', ')}.`,
-        '3. Le seul mot en om à la fin : nom (et prénom, hors corpus).',
-        '4. Intrus : bonne et donner (on suivi de n), pomme et homme (om suivi de m), téléphone (on suivi d\'une voyelle) : on n\'entend pas [ɔ̃] ; monsieur : on se lit [ə], mot à part.',
-        '5. CM2 : ' + FAM.map(f => `${f[0]} → ${f[1]}`).join(' ; ') + '.',
-        '6. ' + SONT.map((s, i) => `${i + 1}) ${s[0].replace('………', s[1])}`).join(' '),
-      ],
-      note: 'Vendredi : dictée des dix mots (8 sur 10 attendus ; CM2 sur 12). « om devant m » ne donne pas [ɔ̃] (pomme, homme) : ne pas plaquer la règle « m devant m, b, p » de en / em.',
-    },
+    ORTHO,
     {
       h: '13h50-14h40', dom: 'EPS', titre: 'parcours ; lutte : rencontres par équipes de fin de cycle et retour sur le bilan',
       comp: 'Conduire et maîtriser un affrontement individuel ; respecter les règles de sécurité ; assumer les rôles sociaux (programme d\'EPS cycle 3) ; malle USEP des jeux d\'opposition',
@@ -328,24 +314,7 @@ module.exports = {
         { t: 'lignes', n: 1 },
       ],
     },
-    {
-      dom: 'Orthographe', niv: 'Tous', titre: 'Le son [ɔ̃] on, om : des constats à la règle', b: [
-        { t: 'p', x: 'Je regarde le classement de mon groupe (lundi).' },
-        { t: 'consigne', n: 1, x: 'Mots en om : quelle lettre vient juste après le m ? Écris trois exemples.' },
-        { t: 'lignes', n: 1 },
-        { t: 'consigne', n: 2, x: 'Le son [ɔ̃] à la fin du mot : écris trois mots terminés par une lettre muette (s, t, d, g).' },
-        { t: 'lignes', n: 1 },
-        { t: 'consigne', n: 3, x: 'Un seul mot du corpus finit par om : lequel ?' },
-        { t: 'lignes', n: 1 },
-        { t: 'consigne', n: 4, x: 'bonne, pomme, homme, donner, téléphone : pourquoi sont-ils des intrus ?' },
-        { t: 'lignes', n: 1 },
-        { t: 'consigne', n: 5, x: 'CM2 : un mot de la même famille fait entendre la lettre muette. long → ……… rond → ……… le front → ……… le nom → ……… le fond → ………' },
-        { t: 'consigne', n: 6, x: 'sont, ont ou son ? (ils étaient → sont ; ils avaient → ont ; mon → son)' },
-        { t: 'p', x: SONT.map((s, i) => `${i + 1}) ${s[0]}`) },
-        { t: 'consigne', x: 'Ma trace écrite' },
-        { t: 'texte', x: ['Le son [ɔ̃] s\'écrit presque toujours ……… : le monde, contre, le garçon.', 'Devant ……… et ………, on écrit om : tomber, l\'ombre, compter.', 'À la fin d\'un mot, souvent une lettre ……… : le pont, long, ils sont. Rares : le nom, le prénom.', '⚠ on, om suivi de n, de m ou d\'une voyelle : pas de [ɔ̃] (bonne, pomme, téléphone).', 'La famille fait entendre la lettre muette : long → longue ; le nom → nommer.', '⚠ ils sont (être) · ils ont (avoir) · son bateau (mon bateau).'], fill: 'FFF8E7' },
-      ],
-    },
+    ...FICHES_ORTHO,
     {
       dom: 'Anglais', niv: 'Tous', titre: 'My interview', b: [
         { t: 'texte', x: ['What\'s your name? · How old are you? · Have you got a brother or a sister? · What\'s your favourite colour?', 'Do you like snow? · Do you like snowmen? · Do you like Christmas trees? · Have you got a stocking?', 'CM2 : Is your brother older than you? · Are you taller than your sister? · Is your sister younger than you?'], fill: 'EAF2FB' },

@@ -43,7 +43,7 @@ const PIEGES = {
 const CHASSE = {
   Lundi: { CM1: 'un GN avec un déterminant possessif', CM2: 'un GN avec deux adjectifs' }, // lundi : lecture non faite (bilan du 14 décembre)
   Mardi: { CM1: 'un GN au féminin pluriel avec un adjectif', CM2: 'une chaîne d\'accord qui traverse le verbe (sujet… verbe… adjectif)' },
-  Jeudi: { CM1: 'un nom qui contient le son [ɔ̃]', CM2: 'un GN qui contient le son [ɔ̃] et un adjectif' },
+  Jeudi: { CM1: 'un nom qui contient le son [ɑ̃] écrit en ou em', CM2: 'un GN qui contient le son [ɑ̃] écrit en ou em, et un adjectif' }, // son [ɑ̃] en, em repris mardi 15 (demande de Pierre)
   Vendredi: {
     CM1: 'commande : un nom propre, un article indéfini, un déterminant démonstratif, un adjectif, un verbe à l\'infinitif',
     CM2: 'commande : un adjectif placé avant le nom, une préposition, un déterminant possessif, un adjectif au masculin pluriel, un verbe au passé simple', // complément du nom retiré (bilan du 14 décembre : non travaillé)
