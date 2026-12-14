@@ -10,7 +10,7 @@ const { seances, fiches } = require('./lib');
   const stem = `${d.num}_${d.jour}_${d.date.replace(' ', '_')}`;
   const g = week.generateurs; const fp = `${stem}_probleme_du_jour.docx`;
   require('./gen').integrer(d, g.dir, g.tables[d.jour], fp);
-  fs.copyFileSync(path.join(g.dir, d.jour + '.docx'), path.join(base, fp));
+  fs.copyFileSync(path.join(g.dir, d.fichierProbleme || d.jour + '.docx'), path.join(base, fp));
   await seances(week, d, path.join(base, `${stem}_seances.docx`));
   await fiches(week, d, path.join(base, `${stem}_fiches_eleves.docx`));
   console.log(base);

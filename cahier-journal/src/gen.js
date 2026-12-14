@@ -168,7 +168,10 @@ function fichesCalcul(dir, jour, tables) {
 function integrer(day, dir, tables, fichierProblemes) {
   day.seances = day.seances.map(s => {
     if (s.dom === 'Calcul mental') return s.garder ? s : seanceCalcul(dir, day.jour, s.h, tables); // garder : séance écrite dans le fichier du jour
-    if (s.dom === 'Problème du jour') return seanceProbleme(dir, day.jour, s.h);
+    if (s.dom === 'Problème du jour') { // serie : jour du générateur dont on prend les problèmes (deux séries le même jour)
+      const p = seanceProbleme(dir, s.serie || day.jour, s.h);
+      return { ...p, titre: (s.prefixe || '') + p.titre, ...(s.note ? { note: s.note } : {}) };
+    }
     return s;
   });
   const autres = day.fiches.filter(f => f.dom !== 'Calcul mental' && f.dom !== 'Problème du jour');

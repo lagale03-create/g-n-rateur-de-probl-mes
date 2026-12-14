@@ -12,7 +12,7 @@ const { planning, seances, fiches } = require('./lib');
     if (week.generateurs) {
       const g = week.generateurs; const fp = `${stem}_probleme_du_jour.docx`;
       require('./gen').integrer(d, g.dir, g.tables[d.jour], fp);
-      require('fs').copyFileSync(path.join(g.dir, d.jour + '.docx'), path.join(base, fp));
+      require('fs').copyFileSync(path.join(g.dir, d.fichierProbleme || d.jour + '.docx'), path.join(base, fp));
     }
     if (week.ortho) require('./ortho_integ').integrerOrtho(d, week.ortho);
     await seances(week, d, path.join(base, `${stem}_seances.docx`));
