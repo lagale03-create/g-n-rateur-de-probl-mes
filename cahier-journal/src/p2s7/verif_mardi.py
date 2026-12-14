@@ -47,6 +47,26 @@ for p, r in d['SONT']:
     chk(r in ('sont', 'ont', 'son'), p)
 attendu = ['sont', 'ont', 'son', 'sont', 'ont', 'son']
 chk([s[1] for s in d['SONT']] == attendu, 'sont/ont/son')
+# 3 bis. Orthographe [ɑ̃] en, em (modèle de Pierre) : chaque mot est dans le texte ou la liste, et sa colonne respecte la règle
+import unicodedata
+txt = d['TEXTE_EN'].lower()
+nu = lambda m: re.sub(r"^(le |la |les |un |une |l'|ils |il )", '', m).split(' (')[0]
+for m, c in d['MOTS_TEXTE']:
+    chk(re.search(r'\b' + re.escape(nu(m)) + r'\b', txt) is not None, f'mot absent du texte : {m}')
+for m, c in d['MOTS_TEXTE'] + d['LISTE']:
+    w = nu(m)
+    if c == 'E': chk(re.search('em[mbp]', w) is not None, f'em sans m, b, p : {m}')
+    if c == 'D': chk(re.match('e[nm]', w) is not None, f'début : {m}')
+    if c == 'F': chk(re.search('(ent|ence|ense|ment)$', w) is not None and m not in d['MUETS'], f'fin : {m}')
+    if c == 'M': chk(re.search('.en.', w) is not None and not re.match('e[nm]', w), f'milieu : {m}')
+for m in d['MUETS']:
+    chk(nu(m).endswith('ent'), f'muet : {m}')
+# tous les mots du texte contenant en / em suivi d'une consonne (hors fin -ent muet seul) sont relevés
+rel = {nu(m) for m, c in d['MOTS_TEXTE']}
+for w in re.findall(r"[a-zàâéèêëîïôûùç']+", txt):
+    w = w.split("'")[-1]
+    if re.search('e[nm]([^aeiouyéèên]|$)', w) and w not in rel and w not in ('ent',):
+        err.append(f'mot du texte en en/em non relevé : {w}')
 # 4. Conjugaison (verbecc)
 PERS = {'je': 0, 'tu': 1, 'il': 2, 'elle': 2, 'nous': 3, 'vous': 4, 'ils': 5}
 for p, v, f in d['ARDOISE']:

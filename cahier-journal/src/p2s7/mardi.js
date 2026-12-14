@@ -79,25 +79,69 @@ MATHS.note = MATHS.note + ' Séance prévue lundi 14 décembre, non faite (bilan
 MATHS.corrige = MATHS.corrige.map((c, i) => i === 0 ? c.replace(' Flash : selon les droites projetées.', ' Rappel : 1,35 = 1 + 3/10 + 5/100 = 135/100 ; 1,35 < 1,5 (3 dixièmes < 5 dixièmes).') : c);
 const FICHES_MATHS = clone(LUNDI.fiches.filter(f => f.dom === 'Mathématiques'));
 
-// ---------- Orthographe : son [ɑ̃] en, em (fiche 10, P2 S6), 1/4 ----------
+// ---------- Orthographe : son [ɑ̃] en, em (fiche 10, P2 S6), 1/2, sur le MODÈLE DE PIERRE (ortho_son_y.docx, 14 décembre) ----------
 // Demande de Pierre (lundi 14 décembre, 18 h) : le son n'a été travaillé ni en P2 S6 (Pierre malade, la remplaçante ne l'a pas fait)
-// ni lundi 14. Mardi repart donc sur le son « en » (fiche 10 de P2 S6), et non sur [ɔ̃] on, om (fiche 11), décalé.
-// Séance et fiches reprises de p2s6/lundi.js (corpus et corrigés vérifiés par p2s6/verif_lundi.py), adaptées à 20 min.
-const S6 = require('../p2s6/lundi');
+// ni lundi 14 ; on repart sur le son « en » (fiche 10), [ɔ̃] on, om (fiche 11) est décalé.
+// Modèle de Pierre pour l'orthographe lexicale : 1) un court texte, souligner les mots où l'on entend le son ;
+// 2) classer les mots du texte et une liste de mots dans un tableau selon leur orthographe (une colonne par graphie / position, une colonne des mots à part) ;
+// 3) un codage couleur qui fait voir une régularité ; 4) « On remarque » (régularités et exceptions) ; 5) le tableau complété à coller dans le cahier.
+// Mardi : étapes 1 à 3 ; jeudi : étapes 4 et 5 (préparation de jeudi). Textes et listes : mots des fiches 10 (p2s6/ortho.js), aucun texte d'auteur.
 const O6 = require('../p2s6/ortho');
-const ORTHO = clone(S6.seances.find(s => s.dom === 'Orthographe'));
-ORTHO.h = '13h30-13h50';
-ORTHO.titre = 'le son [ɑ̃] (1/4) : en, em, le grand corpus, chercher et classer (fiche 10, non faite la semaine dernière)';
-ORTHO.ref = ORTHO.ref.replace('S13', 'S13, fiche 10') + ' ; cadrage : orthographe le mardi 13h30-13h50 ; Éduscol (dix mots, mémorisation explicite le mardi)';
-ORTHO.phases = [
-  ['Remémoration', '2 min', 'Dictée flash de trois mots de la fiche 9 (an, am) : encore, chambre, quand.', 'Écrivent, vérifient au répertoire'],
-  ['Classement en groupes', '10 min', ORTHO.phases.find(p => p[0] === 'Classement en groupes')[2], 'Lisent, classent, nomment leurs groupes'],
-  ['Premier partage', '3 min', 'Chaque groupe annonce ses groupes et ses intrus ; l\'enseignant note au tableau sans trancher ; garder les feuilles pour la séance des constats et de la trace.', 'Annoncent, comparent'],
-  ['Copie flash', '2 min', 'Montre les dix mots 10 secondes, mot par mot, puis les cache : ' + O6.dixMots.join(', ') + ' ; CM2 : + ' + O6.cm2Plus.join(', ') + '.', 'Regardent, épellent dans leur tête, écrivent'],
-  ['Mémorisation', '3 min', 'Pour les six premiers mots : regarder, épeler les yeux fermés, cacher, écrire, vérifier.', 'Épellent, écrivent, vérifient'],
-];
-ORTHO.note = 'Changement du lundi 14 décembre au soir, à la demande de Pierre : le son de la semaine dernière ([ɑ̃] en, em, fiche 10) n\'a pas été travaillé (remplacement), ni le son de cette semaine lundi. On repart donc sur « en » ; le son [ɔ̃] on, om (fiche 11) est décalé. Suite (constats et trace, dictée des dix mots) : jeudi et vendredi si la place le permet, sinon à la rentrée ; c\'est la préparation de jeudi qui la placera. Piège principal : -ent de « vent » (on l\'entend) / « ils tremblent » (muet).';
-const FICHES_ORTHO = clone(S6.fiches.filter(f => f.dom === 'Orthographe'));
+const TEXTE_EN = 'Pendant les vacances, le vent soufflait souvent sur l\'île. Un matin de décembre, les enfants entendirent une tempête arriver. Ils rentrèrent lentement les bateaux et emportèrent les filets dans la grande maison. Ensemble, ils attendirent en silence que le temps se calme.';
+// [mot tel qu'écrit, colonne] ; colonnes : D = en, em au début ; M = en au milieu ; F = en à la fin (-ent, -ment, -ence, -ense) ; E = em devant m, b, p ; X = à part
+// Mots du texte où l'on entend [ɑ̃] (avec an, am : vacances, grande, soulignés mais non classés : déjà vus en fiche 9)
+const MOTS_TEXTE = [['pendant', 'M'], ['le vent', 'F'], ['souvent', 'F'], ['décembre', 'E'], ['les enfants', 'D'], ['ils entendirent', 'D'], ['une tempête', 'E'],
+  ['ils rentrèrent', 'M'], ['lentement', 'F'], ['ils emportèrent', 'E'], ['ensemble', 'D'], ['ils attendirent', 'M'], ['en (en silence)', 'D'], ['le silence', 'F'], ['le temps', 'E']];
+const AN_TEXTE = ['les vacances', 'la grande maison', 'pendant (dant)', 'les enfants (fants)'];
+const LISTE = [['entrer', 'D'], ['enlever', 'D'], ['encore', 'D'], ['enfin', 'D'], ['emmener', 'E'], ['embrasser', 'E'], ["l'empereur", 'E'], ['un emploi', 'E'],
+  ['la dent', 'F'], ['cent', 'F'], ['un parent', 'F'], ['doucement', 'F'], ['un moment', 'F'], ['un vêtement', 'F'], ['la patience', 'F'], ['la défense', 'F'],
+  ['trembler', 'E'], ['un membre', 'E'], ['septembre', 'E'], ['la température', 'E'], ['vendredi', 'M'], ['la cendre', 'M'], ['un serpent', 'F'], ['il pense', 'F'], ['le genre', 'M'], ['l\'argent', 'F'],
+  ['un ennemi', 'X'], ['une chienne', 'X'], ['un examen', 'X'], ['une femme', 'X'], ['bien', 'X'], ['ils tremblent', 'E']];
+const COL = { D: 'en, em au début', M: 'en au milieu', F: 'en à la fin', E: 'em (+ m, b, p)', X: 'à part' };
+const PAT = { D: 'en‑ ‑ ‑ / em‑ ‑ ‑', M: '‑ ‑ en ‑ ‑', F: '‑ ‑ ‑ ent / ment / ence', E: 'em + m, b, p', X: 'on n\'entend pas [ɑ̃] en en / em' };
+const ORDRE = ['D', 'M', 'F', 'E', 'X'];
+const ALL = [...MOTS_TEXTE, ...LISTE];
+const colonne = c => ALL.filter(m => m[1] === c).map(m => m[0]);
+const MUETS = ['ils rentrèrent', 'ils emportèrent', 'ils entendirent', 'ils attendirent', 'ils tremblent']; // -ent final muet (verbes conjugués)
+const ORTHO = {
+  h: '13h30-13h50', dom: 'Orthographe', titre: 'le son [ɑ̃] en, em (fiche 10, non faite la semaine dernière) : souligner, classer, coder (1/2, modèle de la classe)',
+  comp: 'Orthographe lexicale : correspondances phonème-graphèmes, régularités de position ; écrire sans erreur les mots fréquents (programmes 2025, Éduscol)',
+  obj: 'Repérer à l\'oral et à l\'écrit les mots où l\'on entend [ɑ̃] dans un texte ; classer les mots écrits en / em selon la graphie et la place du son ; faire voir par la couleur la lettre qui suit em et le -ent muet des verbes ; copier les dix mots de la semaine.',
+  crit: ['tous les mots en [ɑ̃] du texte soulignés (CM1 : 12 sur 15)', 'chaque mot rangé dans une colonne justifiable', 'la lettre après em entourée en rouge (m, b ou p)', 'les -ent muets soulignés en bleu', 'copie flash : dix mots justes'],
+  mat: 'Fiche « Le son [ɑ̃] : en, em » (texte, liste, tableau, une par élève) ; crayons rouge et bleu ; répertoire orthographique ; affiche des dix mots (cachée, puis montrée 10 s) ; trace de la fiche 9 (an, am)',
+  ref: 'Modèle de Pierre (fiche « son [y] » : texte, soulignement, classement en tableau, codage couleur, « on remarque », tableau à coller) ; démarche inductive (Brissaud et Cogis : observer, classer, formuler, éprouver) ; Catach (graphèmes de position) ; cadrage : orthographe le mardi 13h30-13h50',
+  fiche: 'Tous',
+  coop: 'Binômes hétérogènes : on se met d\'accord sur la colonne avant d\'écrire ; un désaccord est noté au crayon et gardé pour la mise en commun',
+  phases: [
+    ['Le texte', '4 min', 'Lit le texte à voix haute, deux fois. « Souligne tous les mots dans lesquels tu entends le son [ɑ̃]. » Ne dit pas comment il s\'écrit.', 'Écoutent, relisent, soulignent'],
+    ['Classer', '9 min', '« Avec les mots du texte écrits en ou em et les mots de la liste, complétez le tableau selon leur orthographe. » Relances : « Où est le son dans le mot ? » « Qu\'est-ce qui vient juste après le m ? » « Lis le mot à voix haute : entends-tu vraiment [ɑ̃] ? »', 'Classent en binômes, notent les désaccords'],
+    ['Coder en couleur', '3 min', '« Entourez en rouge la lettre qui suit em. Soulignez en bleu les mots qui finissent par -ent sans qu\'on entende [ɑ̃]. »', 'Entourent, soulignent'],
+    ['Premier partage', '2 min', 'Deux binômes lisent une colonne ; l\'enseignant note les désaccords au tableau sans trancher. Les fiches sont gardées pour jeudi (« On remarque » et tableau à coller).', 'Lisent, comparent'],
+    ['Copie flash', '2 min', 'Montre les dix mots 10 secondes, mot par mot, puis les cache : ' + O6.dixMots.join(', ') + ' ; CM2 : + ' + O6.cm2Plus.join(', ') + '.', 'Regardent, épellent dans leur tête, écrivent'],
+  ],
+  diff: [['Table d\'appui', 'texte lu par l\'enseignant ; liste réduite aux 16 premiers mots ; colonnes « au début » et « em » seulement, puis le reste en mise en commun'], ['CM2', 'trouver les mots qui pourraient aller dans deux colonnes (ensemble, lentement, entendirent) et dire pourquoi']],
+  corrige: [
+    'Mots du texte où l\'on entend [ɑ̃] écrit en, em : ' + MOTS_TEXTE.map(m => m[0]).join(', ') + ' ; et, écrits an (fiche 9) : vacances, grande, et la 2e syllabe de pendant et d\'enfants.',
+    ...ORDRE.map(c => `${COL[c]} (${PAT[c]}) : ${colonne(c).join(', ')}.`),
+    'Rouge (lettre après em) : ' + colonne('E').map(m => m.replace(/^(le |la |un |une |l'|ils )/, '')).join(', ') + ' → toujours m, b ou p.',
+    'Bleu (-ent muet) : ' + MUETS.join(', ') + ' : verbes conjugués avec ils ; comparer avec le vent, souvent, la dent, où -ent se prononce [ɑ̃].',
+    'À part : un ennemi, une chienne (en se lit [ɛ]) ; un examen, bien ([ɛ̃]) ; une femme (em se lit [a]). ils tremblent va bien dans la colonne em (trem-), mais son -ent final est muet : bleu.',
+    'Deux colonnes possibles (CM2) : ensemble (en- au début, em devant b), lentement (en au milieu, -ment à la fin), ils entendirent (en- au début, en au milieu) : on accepte les deux si l\'élève justifie.',
+    'Dix mots : ' + O6.dixMots.join(', ') + ' ; CM2 : + ' + O6.cm2Plus.join(', ') + ' ; élèves fragiles : les six premiers.',
+    'Pour jeudi, « On remarque » attendu : au début du mot, on écrit souvent en- ou em- (entrer, emporter) ; devant m, b, p, on écrit em (emmener, trembler, le temps) ; à la fin des noms et des mots invariables, -ent, -ment, -ence, -ense (le vent, souvent, lentement, le silence) ; ⚠ -ent à la fin d\'un verbe avec ils / elles ne se prononce pas (ils tremblent) ; ⚠ en, em ne font pas toujours [ɑ̃] : ennemi, examen, femme.',
+  ],
+  note: 'Séance construite sur le modèle de Pierre (fiche « son [y] », 14 décembre) : texte, soulignement, classement en tableau, codage couleur ; jeudi : « On remarque » et tableau complété à coller dans le cahier. Le texte est écrit pour la classe (mer, île, tempête), sans emprunt au roman. Le son [ɔ̃] on, om (fiche 11) est décalé à la rentrée. Piège principal : -ent de « vent » (on l\'entend) / « ils tremblent » (muet).',
+};
+const FICHES_ORTHO = [{
+  dom: 'Orthographe', niv: 'Tous', titre: 'Le son [ɑ̃] : en, em', b: [
+    { t: 'consigne', n: 1, x: 'Souligne dans le texte tous les mots dans lesquels tu entends le son [ɑ̃].' },
+    { t: 'texte', x: TEXTE_EN },
+    { t: 'consigne', n: 2, x: 'Avec les mots du texte écrits en ou em et les mots suivants, complète le tableau selon leur orthographe.' },
+    { t: 'texte', x: LISTE.map(m => m[0]).join(', ') + '.', small: true, fill: 'FFF8E7' },
+    { t: 'pose', x: ORDRE.map(c => `${COL[c]} : ${PAT[c]}`), h: 6400 },
+    { t: 'consigne', n: 3, x: 'Entoure en rouge la lettre qui suit em. Souligne en bleu les mots qui finissent par -ent sans qu\'on entende [ɑ̃].' },
+  ],
+}];
 
 module.exports = {
   jour: 'Mardi', date: '15 décembre', num: '02',
@@ -325,5 +369,5 @@ module.exports = {
     },
   ],
   // pour verif_mardi.py
-  _verif: { GN, EX1, ACC, PLUR, OM, MUET, SONT, FAM, ARDOISE, PHRASE_CONJ, PHRASE },
+  _verif: { MOTS_TEXTE, LISTE, TEXTE_EN, MUETS, GN, EX1, ACC, PLUR, OM, MUET, SONT, FAM, ARDOISE, PHRASE_CONJ, PHRASE },
 };
