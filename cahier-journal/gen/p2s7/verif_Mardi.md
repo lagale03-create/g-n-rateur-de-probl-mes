@@ -7,3 +7,7 @@ Préparé le lundi 14 décembre au soir (tâche planifiée), 16h31 heure de Pari
 - `python3 src/p2s7/verif_mardi.py` : 184 contrôles, 0 erreur (corpus de GN présents dans plan_P2.md, chapitres ≤ 20, sans complément du nom, natures des déterminants ; accords ; groupes on/om ; conjugaisons verbecc ; problème du jour ; horaires et durées des phases). `verif_lundi.py` (maths reprises de lundi) : 229 contrôles, 0 erreur.
 - PDF : séances 13 pages, fiches 13 pages (récapitulatif + 12 fiches, une par page), problème du jour 5 pages ; pas de page blanche, pas de « undefined ».
 - Décisions : phrase de dictée changée (« Les pêcheurs sont partis en mer sur leur bateau. ») pour ne pas annoncer le ch. 25 ; corpus de grammaire des ch. 2 à 20 au lieu de 20-21 ; anglais déplacé à 14h40, EPS 50 min, arts 35 min pour loger la seconde série du problème du jour.
+
+## Mise à jour du lundi 14 décembre au soir (orthographe lexicale)
+- Orthographe de 13h30 refaite à la demande de Pierre : son [ɑ̃] en, em (fiche 10, non faite en S6) au lieu de [ɔ̃], sur son modèle (sons/MODELE.md) ; dix mots de la fiche 10. Planning de la semaine (son, objectifs, lignes orthographe et dictée réflexive) aligné.
+- `python3 src/p2s7/verif_mardi.py` : 246 contrôles, 0 erreur (dont : chaque mot du texte et de la liste dans sa colonne, aucun mot du texte oublié).
