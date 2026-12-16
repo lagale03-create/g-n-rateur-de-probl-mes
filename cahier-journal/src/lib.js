@@ -32,10 +32,13 @@ const sansBord = { style: BorderStyle.NONE, size: 0, color: 'FFFFFF' };
 const sansBords = { top: sansBord, bottom: sansBord, left: sansBord, right: sansBord };
 
 // Texte enrichi minimal : **gras**
+// Marques : **gras** ; {r:texte} en rouge gras ; {b:texte} en bleu souligné (codage couleur de l'orthographe lexicale)
 function runs(txt, o = {}) {
-  const parts = String(txt).split(/(\*\*[^*]+\*\*)/);
+  const parts = String(txt).split(/(\*\*[^*]+\*\*|\{[rb]:[^}]+\})/);
   return parts.filter(p => p !== '').map(p => p.startsWith('**')
     ? new TextRun({ text: p.slice(2, -2), bold: true, font: o.font, size: o.size, color: o.color })
+    : p.startsWith('{r:') ? new TextRun({ text: p.slice(3, -1), bold: true, font: o.font, size: o.size, color: 'C00000' })
+    : p.startsWith('{b:') ? new TextRun({ text: p.slice(3, -1), bold: o.bold, underline: {}, font: o.font, size: o.size, color: '0070C0' })
     : new TextRun({ text: p, bold: o.bold, italics: o.italics, font: o.font, size: o.size, color: o.color }));
 }
 function P(txt, o = {}) {

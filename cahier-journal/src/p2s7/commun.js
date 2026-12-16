@@ -29,6 +29,7 @@ const PHRASES = {
   Lundi: "Les nuits d'hiver paraissent longues sur l'île.",
   // Mardi : phrase changée le 14 décembre (bilan de Pierre) : la classe est au ch. 20, « Oncle Billy est parti en mer » aurait anticipé le ch. 25.
   Mardi: 'Les pêcheurs sont partis en mer sur leur bateau.',
+  // Jeudi : phrase prévue, NON dictée (règle de Pierre du 14 décembre : il donne la phrase la veille ; elle portait sur [ɔ̃], décalé à la rentrée).
   Jeudi: 'Le lapin a sauté par-dessus le pont.',
   Vendredi: 'Lucy a retrouvé les noms de sa famille.',
 };

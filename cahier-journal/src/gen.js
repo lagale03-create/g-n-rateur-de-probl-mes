@@ -72,7 +72,7 @@ function seanceProbleme(dir, jour, h) {
       ['Évaluation', '18 min', 'Observe sans intervenir ; note qui schématise.', 'Résolvent seuls'],
     ] : [
       ['Lecture', '3 min', 'Lit l\'énoncé de chaque niveau à voix haute (les ★ d\'abord).', 'Surlignent la question ; ★★★ surlignent les données utiles'],
-      ['Recherche', '10 min', jour === 'Jeudi' ? 'Rappelle le problème de lundi : même histoire, mais on cherche autre chose.' : 'Passe auprès des ★ : questions guidées une par une.', 'Cherchent, écrivent les étapes'],
+      ['Recherche', '10 min', jour === 'Jeudi' ? 'Rappelle le problème du jour 1 : même histoire, mais on cherche autre chose.' : 'Passe auprès des ★ : questions guidées une par une.', 'Cherchent, écrivent les étapes'],
       ['Mise en commun', '7 min', 'Fait nommer les situations (réitération, retrait…) et compare deux procédures.', 'Expliquent, corrigent'],
     ],
     diff: [['★', eval_ ? 'énoncé à deux étapes, lu par l\'enseignant sur demande' : 'questions guidées, une ligne de réponse par étape'], ['★★★', 'données parasites à éliminer, plus d\'étapes']].concat(jour === 'Jeudi' ? [['Rapides', 'problème 2 en défi']] : []),
