@@ -7,3 +7,7 @@ Préparé le mercredi 16 décembre au soir (tâche planifiée), 16h31 heure de P
 - Conjugaison de sauter contrôlée avec verbecc ; `verif_mardi.py` relancé après la modification de lib.js (couleurs) : 246 contrôles, 0 erreur.
 - Phases de la Lune : premier quartier le 17 décembre 2026, pleine Lune le 24 décembre 2026 (pleine-lune.org).
 - PDF : séances 14 pages, fiches 9 pages (récapitulatif + 8 fiches), problème du jour 5 pages, planning 5 pages ; pas de page blanche, pas de « undefined ».
+
+## Relance manuelle (mercredi 16 décembre, 20h46 heure de Paris)
+- Aucun nouveau bilan, et ni la phrase de dictée réflexive ni le texte de réécriture n'ont été donnés depuis 16h31 : jeudi.js inchangé.
+- `verif_jeudi.py` relancé : 186 contrôles, 0 erreur. Documents régénérés et convertis en PDF : séances 14 pages, fiches 9 pages, problème du jour 5 pages ; pas de page blanche, pas de « undefined ».
