@@ -1,0 +1,70 @@
+{
+ "bandes": [
+  {
+   "nom": "A",
+   "parts": 4,
+   "colorie": 3,
+   "unites": 1
+  },
+  {
+   "nom": "B",
+   "parts": 6,
+   "colorie": 5,
+   "unites": 1
+  },
+  {
+   "nom": "C",
+   "parts": 10,
+   "colorie": 7,
+   "unites": 1
+  },
+  {
+   "nom": "D (CM2)",
+   "parts": 4,
+   "colorie": 5,
+   "unites": 2
+  }
+ ],
+ "frac_cm1": {
+  "debut": 0,
+  "pas": [
+   1,
+   4
+  ],
+  "A": 3,
+  "B": 7
+ },
+ "frac_cm2": {
+  "debut": 0,
+  "pas": [
+   1,
+   3
+  ],
+  "A": 2,
+  "B": 7
+ },
+ "dec_cm1": {
+  "debut": [
+   8,
+   1
+  ],
+  "pas": [
+   1,
+   10
+  ],
+  "K": 3,
+  "L": 7
+ },
+ "dec_cm2": {
+  "debut": [
+   52,
+   10
+  ],
+  "pas": [
+   1,
+   100
+  ],
+  "M": 4,
+  "N": 9
+ }
+}
